@@ -32,7 +32,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/manofbackend/msw-scenarios.git"
+    "url": "git+https://github.com/hyun-Bell/msw-scenarios.git"
   },
   "keywords": [
     "msw",
@@ -42,7 +42,7 @@
   ],
   "author": "hyunBell",
   "license": "MIT",
-  "homepage": "https://github.com/manofbackend/msw-scenarios#readme",
+  "homepage": "https://github.com/hyun-Bell/msw-scenarios#readme",
   "devDependencies": {
     "@changesets/cli": "^2.29.5",
     "@playwright/test": "^1.49.0",

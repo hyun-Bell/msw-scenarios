@@ -581,10 +581,10 @@ MIT License - 자세한 내용은 [LICENSE](../../LICENSE) 파일을 참조하�
 
 ## 🤝 기여하기
 
-버그 리포트나 기능 제안은 [GitHub Issues](https://github.com/manofbackend/msw-scenarios/issues)에 등록해 주세요.
+버그 리포트나 기능 제안은 [GitHub Issues](https://github.com/hyun-Bell/msw-scenarios/issues)에 등록해 주세요.
 
 ---
 
 <div align="center">
-  Made with ❤️ by <a href="https://github.com/manofbackend">hyunBell</a>
+  Made with ❤️ by <a href="https://github.com/hyun-Bell">hyunBell</a>
 </div>

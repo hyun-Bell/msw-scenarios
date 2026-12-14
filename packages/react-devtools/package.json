@@ -28,7 +28,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/manofbackend/msw-scenarios.git",
+    "url": "git+https://github.com/hyun-Bell/msw-scenarios.git",
     "directory": "packages/react-devtools"
   },
   "keywords": [
@@ -41,7 +41,7 @@
   ],
   "author": "hyunBell",
   "license": "MIT",
-  "homepage": "https://github.com/manofbackend/msw-scenarios#readme",
+  "homepage": "https://github.com/hyun-Bell/msw-scenarios#readme",
   "peerDependencies": {
     "react": ">=16.8.0",
     "react-dom": ">=16.8.0"
